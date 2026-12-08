@@ -3,19 +3,19 @@
     <channel>
         <title>Vow</title>
         <item>
-            <title>1.0.30</title>
-            <pubDate>Tue, 08 Dec 2026 20:51:09 +0530</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
+            <title>1.0.31</title>
+            <pubDate>Tue, 08 Dec 2026 23:39:52 +0530</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow-1.0.30.dmg" length="4338899" type="application/octet-stream" sparkle:edSignature="EZFK6YrAfEEX/406929J5Z17TRlWEx/Zqj+Jnog0ZWc8vxWYzgeIw+zbnty0MODbU8UZuegmsRxw3FZVKUX5BA=="/>
+            <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow-1.0.31.dmg" length="4351470" type="application/octet-stream" sparkle:edSignature="AiUm9NaUTrt0AIexEje6VIGAj7zc7iDOWa9q03mHppaMhaMLMl9QTI1GTnCn3eG63+5H6fkaPVX4GiXx5hPjBg=="/>
             <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow30-29.delta" sparkle:deltaFrom="29" length="159942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IeE3JxqZnhX7q4hBrx3D4ssD1ZCObpqJCjAWsCV3fcTmJitohYsjPvgLdFimTwMbJ3Ev2iv5jJwlNXsbT9maCw=="/>
-                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow30-27.delta" sparkle:deltaFrom="27" length="1295798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IFCTuCJ4V5KNYZJvWlWF8q2tgL+TQpDTAwgTBFyPRhuK19lUBWucjC5/fVHBW6KuksGQJk8qz/6vP/ygxk3+Aw=="/>
-                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow30-26.delta" sparkle:deltaFrom="26" length="1295774" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sPwO0ND8QVhaLxGqYo7Wdw1s1Aarkla456LDx86NJmP9oVcM6Rl6jTwv8+Tz7bsqPwd75MMVTiHIBvElPACICA=="/>
-                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow30-25.delta" sparkle:deltaFrom="25" length="1356418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4SPVOFhbm9BeMLxPphaNJahvzHC0oVVVXiWXS0Fc5vm4CWgghpBYUXmps0OdE468gG+UYFuX0ZLME5OH0lv6Bw=="/>
-                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow30-24.delta" sparkle:deltaFrom="24" length="1370670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CD5TGY7tMcTdTv8VmeFGqW20Cxr0a9sOEdIAjCSvuKoXRtqN47SusPZ8R2ywIazinYwIgtLO71ERKH/QZn3zDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow31-30.delta" sparkle:deltaFrom="30" length="158266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jZ6jy64R8C8Uup3AdTCR8QPvyUPjl0Gxz0Ha33xNgOSN9Js7R6/GTvs57eO1EiNmFy7hwdFvNPCDgFtOpoLbAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow31-29.delta" sparkle:deltaFrom="29" length="228494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4SiY3jjZ8lYGb2jOof78wxpzGeb4iLfSX55OcqW0O/PlT+/vq0yqEDQrrbvVi/wej9cRgdx4hCDRhz+A5TBTBA=="/>
+                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow31-27.delta" sparkle:deltaFrom="27" length="1324302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oXm2jXholpkuqZfhVMpofiXEs2rY2IznLOy2kVV5Wk9LWI0Vq1c/QyG5vQ8AG5rsf5YkK9P86eKFkLREhdJgBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow31-26.delta" sparkle:deltaFrom="26" length="1323802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1CCgXC8I3PRz54h4kFeIdtO/afx2prGwPwXaKi5cU6NMPPEE//bspbUm2V1OMtnnbuIbhsQcgvUNZwWAj7xVAQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow31-25.delta" sparkle:deltaFrom="25" length="1375026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i8FuDkGx502+Nqv3WvK8ZD/GCNtBu5ZjpnyfxLw72VFKLr5SzwX3ugW5eBBc65axdPAvi1INfLvcapBXSU+bDQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
